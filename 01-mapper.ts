@@ -21,10 +21,7 @@ function mapearPacientes(dadosBrutos: RawPaciente[]): Paciente[] {
     const deMaior: boolean = calculoIdade
 
     return {
-      id: raw.CD_ATENDIMENTO,
-      nome: raw.NM_PACIENTE.trim(), 
-      sexo: sexoFormatado ,
-      maiorDeIdade: deMaior
+      id: raw.CD_ATENDIMENTO
     };
   });
 }
